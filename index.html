@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diamond Group Pvt Ltd | Premium Passenger Transport</title>
+    
+    <!-- Google Fonts: Poppins for a modern, clean look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons for modern, lightweight icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#0f172a', // Deep slate blue for luxury
+                        secondary: '#f59e0b', // Amber/Gold for the "Diamond" touch
+                        accent: '#3b82f6', // Bright blue
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for things Tailwind can't easily handle inline */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .service-card:hover .service-icon {
+            transform: scale(1.1);
+            color: #f59e0b;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased overflow-x-hidden">
+
+    <!-- Header & Navigation -->
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-transparent py-4">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2 group">
+                    <i class="ph-fill ph-diamond text-3xl text-secondary group-hover:rotate-180 transition-transform duration-700"></i>
+                    <div>
+                        <h1 class="text-xl md:text-2xl font-bold text-white transition-colors duration-300 nav-text tracking-tight">DIAMOND GROUP</h1>
+                        <p class="text-[10px] text-gray-300 uppercase tracking-widest nav-subtext">Pvt Ltd</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="text-white nav-link font-medium hover:text-secondary transition-colors text-sm uppercase tracking-wide">Home</a>
+                    <a href="#about" class="text-white nav-link font-medium hover:text-secondary transition-colors text-sm uppercase tracking-wide">About</a>
+                    <a href="#services" class="text-white nav-link font-medium hover:text-secondary transition-colors text-sm uppercase tracking-wide">Fleet & Services</a>
+                    <a href="#contact" class="bg-secondary text-white px-6 py-2.5 rounded-full font-medium hover:bg-yellow-500 transition-all shadow-lg shadow-secondary/30 transform hover:-translate-y-0.5">Book Now</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white nav-text p-2">
+                    <i class="ph ph-list text-3xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu" class="fixed inset-0 bg-primary/98 backdrop-blur-xl z-40 transform translate-x-full transition-transform duration-300 flex flex-col justify-center items-center gap-8 md:hidden">
+            <button id="close-menu-btn" class="absolute top-6 right-6 text-white p-2">
+                <i class="ph ph-x text-3xl"></i>
+            </button>
+            <a href="#home" class="mobile-link text-white text-2xl font-medium hover:text-secondary transition-colors">Home</a>
+            <a href="#about" class="mobile-link text-white text-2xl font-medium hover:text-secondary transition-colors">About</a>
+            <a href="#services" class="mobile-link text-white text-2xl font-medium hover:text-secondary transition-colors">Services</a>
+            <a href="#contact" class="mobile-link text-white text-2xl font-medium hover:text-secondary transition-colors">Contact Us</a>
+            <a href="#contact" class="mobile-link mt-4 bg-secondary text-white px-8 py-3 rounded-full font-semibold">Book a Trip</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg relative h-screen min-h-[600px] flex items-center justify-center">
+        <div class="container mx-auto px-4 relative z-10 text-center mt-16">
+            <span class="inline-block py-1 px-3 rounded-full bg-secondary/20 text-secondary border border-secondary/30 text-sm font-semibold mb-6 tracking-wider uppercase backdrop-blur-sm">
+                Premium Passenger Transport
+            </span>
+            <h2 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6 drop-shadow-lg">
+                Your Journey, <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-yellow-300">Our Priority.</span>
+            </h2>
+            <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light drop-shadow-md">
+                Experience unparalleled comfort and reliability. From regular commutes to luxury special tours, Diamond Group guarantees a safe and memorable ride across the island.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#services" class="bg-secondary text-primary px-8 py-4 rounded-full font-bold text-lg hover:bg-yellow-400 transition-all shadow-xl shadow-secondary/20 flex items-center justify-center gap-2">
+                    Explore Our Fleet <i class="ph-bold ph-arrow-right"></i>
+                </a>
+                <a href="#contact" class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all flex items-center justify-center gap-2">
+                    Contact Us <i class="ph-bold ph-phone-call"></i>
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <a href="#about" class="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white animate-bounce hidden md:block">
+            <i class="ph ph-mouse text-3xl opacity-70"></i>
+            <i class="ph ph-caret-down text-xl block text-center -mt-2 opacity-70"></i>
+        </a>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&q=80&w=1000" alt="Luxury Coach Bus" class="rounded-2xl shadow-2xl z-10 relative">
+                    <div class="absolute -bottom-6 -right-6 w-48 h-48 bg-secondary/10 rounded-full z-0 blur-3xl"></div>
+                    <!-- Experience Badge -->
+                    <div class="absolute -bottom-8 -left-4 bg-primary text-white p-6 rounded-xl shadow-xl border-l-4 border-secondary hidden md:block">
+                        <div class="flex items-center gap-4">
+                            <span class="text-4xl font-bold text-secondary">15+</span>
+                            <span class="text-sm leading-tight font-medium">Years of <br>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="h-1 w-12 bg-secondary rounded-full"></div>
+                        <h3 class="text-secondary font-bold uppercase tracking-widest text-sm">About Us</h3>
+                    </div>
+                    <h2 class="text-3xl md:text-5xl font-bold text-primary mb-6 leading-tight">Setting the Standard in Passenger Travel</h2>
+                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                        At <span class="font-semibold text-primary">Diamond Group Pvt Ltd</span>, we believe that the journey is just as important as the destination. We are a premier passenger transport company dedicated to providing safe, timely, and luxurious travel solutions for all your needs.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Whether you need a reliable daily commute, a comfortable van for a family outing, or a premium luxury coach for a corporate event, our extensive fleet and professional drivers ensure an experience that exceeds expectations.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-secondary/10 p-3 rounded-lg text-secondary">
+                                <i class="ph-fill ph-shield-check text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-primary text-lg">Safety First</h4>
+                                <p class="text-sm text-gray-500">Rigorous maintenance & expert drivers.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-secondary/10 p-3 rounded-lg text-secondary">
+                                <i class="ph-fill ph-armchair text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-primary text-lg">Premium Comfort</h4>
+                                <p class="text-sm text-gray-500">Modern fleet with top-tier amenities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Fleet Section -->
+    <section id="services" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="flex items-center justify-center gap-3 mb-4">
+                    <div class="h-1 w-8 bg-secondary rounded-full"></div>
+                    <h3 class="text-secondary font-bold uppercase tracking-widest text-sm">Our Fleet & Services</h3>
+                    <div class="h-1 w-8 bg-secondary rounded-full"></div>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-bold text-primary mb-6">The Perfect Ride for Every Occasion</h2>
+                <p class="text-gray-600 text-lg">From intimate group travel to mass passenger transport, explore our diverse range of vehicles designed for your specific needs.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 group">
+                    <div class="bg-blue-50 w-16 h-16 rounded-xl flex items-center justify-center mb-6 text-primary service-icon transition-all duration-300">
+                        <i class="ph-fill ph-bus text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3 group-hover:text-secondary transition-colors">Luxury Buses</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">Top-of-the-line coaches with AC, reclining seats, Wi-Fi, and entertainment systems. Perfect for long-distance and corporate tours.</p>
+                    <ul class="space-y-2 mb-6 text-sm text-gray-500">
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-green-500"></i> Fully Air-Conditioned</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-green-500"></i> 40-54 Seating Capacity</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 group">
+                    <div class="bg-blue-50 w-16 h-16 rounded-xl flex items-center justify-center mb-6 text-primary service-icon transition-all duration-300">
+                        <i class="ph-fill ph-van text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3 group-hover:text-secondary transition-colors">KDH Vans</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">Premium Toyota KDH vans offering privacy and comfort. Ideal for family trips, VIP transport, and airport transfers.</p>
+                    <ul class="space-y-2 mb-6 text-sm text-gray-500">
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-green-500"></i> Plush Seating</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-green-500"></i> 9-14 Seating Capacity</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 group">
+                    <div class="bg-blue-50 w-16 h-16 rounded-xl flex items-center justify-center mb-6 text-primary service-icon transition-all duration-300">
+                        <i class="ph-fill ph-users-three text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3 group-hover:text-secondary transition-colors">Regular Buses</h3>
+                    <p class="text-gray-600 mb-4 text-sm leading-relaxed">Cost-effective, reliable, and punctual buses for daily commutes, staff transport, and large-scale point-to-point travel.</p>
+                    <ul class="space-y-2 mb-6 text-sm text-gray-500">
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-green-500"></i> Highly Reliable</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-green-500"></i> Cost-Effective</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100 group bg-primary text-white">
+                    <div class="bg-white/10 w-16 h-16 rounded-xl flex items-center justify-center mb-6 text-secondary service-icon transition-all duration-300">
+                        <i class="ph-fill ph-map-trifold text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 group-hover:text-secondary transition-colors">Special Trips</h3>
+                    <p class="text-gray-300 mb-4 text-sm leading-relaxed">Customized itineraries for pilgrimages, school trips, weddings, and island-wide sightseeing tours.</p>
+                    <ul class="space-y-2 mb-6 text-sm text-gray-300">
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-secondary"></i> Custom Routing</li>
+                        <li class="flex items-center gap-2"><i class="ph-bold ph-check text-secondary"></i> Dedicated Coordinators</li>
+                    </ul>
+                    <a href="#contact" class="inline-block mt-2 text-secondary font-semibold hover:text-white transition-colors flex items-center gap-1">
+                        Get a Quote <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-secondary">
+        <div class="container mx-auto px-4 md:px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6">Ready to plan your next journey?</h2>
+            <p class="text-primary/80 mb-8 text-lg max-w-2xl mx-auto">Contact our booking team today to check availability, get custom quotes, and secure your premium transport.</p>
+            <a href="#contact" class="bg-primary text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-gray-800 transition-all shadow-xl shadow-primary/20 inline-block">
+                Contact Reservations
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer & Contact -->
+    <footer id="contact" class="bg-primary text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand Info -->
+                <div class="lg:col-span-1">
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <i class="ph-fill ph-diamond text-3xl text-secondary"></i>
+                        <div>
+                            <h2 class="text-xl font-bold text-white tracking-tight">DIAMOND GROUP</h2>
+                            <p class="text-[10px] text-gray-400 uppercase tracking-widest">Pvt Ltd</p>
+                        </div>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Your trusted partner in passenger transport. Delivering luxury, safety, and reliability across every mile of your journey.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-secondary hover:text-primary transition-all duration-300">
+                            <i class="ph-fill ph-facebook-logo text-xl"></i>
+                        </a>
+                        <a href="#" class="w
